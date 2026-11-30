@@ -1,7 +1,5 @@
 # Become the person who reads the docs
 
-**Track:** Module 3 — RAG, LangChain, agents · **When:** Week 5, Day 2 · **Status:** Required
-
 This repository contains everything you need for this lab.
 
 ## Files

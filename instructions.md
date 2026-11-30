@@ -6,6 +6,14 @@
 > request back into this repository. An AI reviewer will check your PR against `rubric.md` and
 > leave feedback directly on the PR. See `README.md` for the full workflow.
 
+## Core path
+
+1. Complete **Step 1: Set Up n8n Environment for Testing**.
+2. Complete **Step 2: Access Class Workflows**.
+3. Complete **Step 3: Analyze Workflows and Document Nodes**.
+
+> **Work requirement:** The tips provide guidance and partial templates. They do not provide the complete solution. You must do the work, run the checks, and explain your own result.
+
 ## Learning Goal
 
 You will build one n8n Node Study Guide workflow path and prove data moves from input to output correctly.
@@ -22,6 +30,9 @@ Submit one `lab_proof.md` with the workflow export or configuration, one executi
 
 ## Pseudocode
 
+<details>
+<summary>Show code for this step (text)</summary>
+
 ```text
 INPUT: source event, message, ticket, or payload
 DECIDE: required fields, routing rule, and destination
@@ -30,9 +41,14 @@ VERIFY: inspect one successful run and output artifact
 EXPLAIN: justify the mapping and operational risk
 ```
 
+</details>
+
 ## Prompt Discipline
 
 Use AI for review, debugging, or critique. Do not ask it to produce the final artifact or final answer.
+
+<details>
+<summary>Show code for this step (text)</summary>
 
 ```text
 Role: Workflow reviewer
@@ -42,6 +58,8 @@ Constraints: Do not build the workflow for me. Find brittle mappings and missing
 Output format: three workflow risks, two trace checks, and one simplification.
 Verification: Name the execution evidence that proves the workflow ran.
 ```
+
+</details>
 
 ## Build
 
@@ -153,6 +171,9 @@ Use the template below to create your reference table. You can create this in:
 **Table Template:**
 
 **Table template:**
+<details>
+<summary>Show code for this step (markdown)</summary>
+
 ```markdown
 # n8n Node Reference Table
 
@@ -171,6 +192,8 @@ Use the template below to create your reference table. You can create this in:
 | XML | Property Name, Direction | — | Converts XML ↔ JSON | XML string or JSON | JSON or XML string | Format conversion |
 | Notion | Resource (Database Page, Block, Page, Data Source), Operation | — | Notion API calls | n8n data | Notion response | Database operations |
 ```
+
+</details>
 
 > 💡 **Tip:** n8n renames and restructures node operations regularly (the OpenAI and Notion nodes above both changed their operation names in 2025-2026). If a node in your workflow looks different from what a teammate describes, check the node's official docs page under [n8n's integrations library](https://docs.n8n.io/integrations/) before assuming you configured it wrong. It's often just a version difference.
 
@@ -228,3 +251,41 @@ Before you submit:
 
 - Add one operational control: retry handling, error notification, duplicate detection, audit logging, or a second route.
 - Create a small UI with vibecoding only if it safely submits or previews the workflow input. Deploy only if no credentials are exposed.
+
+## Progressive tips and templates
+
+Use this section after you try the core path.
+
+### Tip 1: Complete one checkpoint
+
+Finish one task and record its evidence before you start the next task.
+
+### Tip 2: Open only the help for the current task
+
+If the lab contains a collapsed code block, open the block for the current step. The block is a partial template. It is not the complete solution.
+
+### Tip 3: Ask for one missing piece
+
+If you are stuck, state the task, the result you expected, the result you observed, and the smallest check you tried.
+
+## Learning flow and CFU
+
+Use this workflow for the lab.
+
+1. Complete the core path before you start optional work.
+2. Work on one step at a time. Use a 20-minute work block.
+3. After each block, write one sentence: what changed, what you observed, or what you will check next.
+4. If you are stuck for 10 minutes, stop. Record the symptom, two possible causes, and the smallest next check.
+5. Use AI for explanation, review, or debugging. Keep the final code, evidence, and decisions in your own files.
+
+### CFU check
+
+Submit `lab_proof.md` with these five items:
+
+- The lab goal and the artifact that you changed.
+- One input or run and the evidence that it produced.
+- The final output.
+- One failure, limitation, or unanswered question.
+- One reusable rule for your next lab.
+
+Use short sentences. Name files, commands, inputs, and outputs. This check supports clear technical writing, focused task steps, and structured reflection.
